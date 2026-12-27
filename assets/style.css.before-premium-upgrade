@@ -1,0 +1,270 @@
+:root {
+  --green: #123d2b;
+  --deep-green: #092719;
+  --gold: #d4ad50;
+  --white: #ffffff;
+  --light: #f5f7f3;
+  --text: #202820;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.site-header {
+  background: var(--deep-green);
+  padding: 14px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.brand img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  background: white;
+  border-radius: 50%;
+}
+
+.brand small {
+  display: block;
+  color: var(--gold);
+  font-size: 12px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--deep-green), var(--green));
+  color: white;
+  padding: 90px 8%;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.15;
+  margin: 18px 0;
+}
+
+.hero-content > p:not(.eyebrow) {
+  max-width: 650px;
+  font-size: 18px;
+}
+
+.hero-logo img {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  margin: auto;
+  border-radius: 12px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+h2 {
+  color: var(--green);
+  font-size: clamp(28px, 4vw, 38px);
+  line-height: 1.2;
+  margin: 12px 0 20px;
+}
+
+h3 {
+  color: var(--green);
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 25px;
+  background: var(--gold);
+  color: var(--deep-green);
+  font-weight: 800;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.button:hover {
+  background: white;
+}
+
+.intro,
+.values,
+.contact {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.intro > p:not(.eyebrow),
+.contact > p:not(.eyebrow) {
+  max-width: 780px;
+  margin: 12px auto;
+}
+
+.section-dark {
+  background: var(--deep-green);
+  color: white;
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.section-dark h2,
+.section-dark h3 {
+  color: white;
+}
+
+.cards,
+.value-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.card {
+  background: white;
+  color: var(--text);
+  padding: 30px;
+  border-radius: 8px;
+  border-bottom: 4px solid var(--gold);
+  text-align: left;
+}
+
+.value-grid > div {
+  padding: 25px;
+  background: var(--light);
+  border-radius: 8px;
+}
+
+.contact {
+  background: var(--light);
+}
+
+.contact-note {
+  font-weight: 700;
+  color: var(--green);
+}
+
+footer {
+  background: var(--deep-green);
+  color: white;
+  padding: 35px 15px;
+  text-align: center;
+}
+
+.footer-logo {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  background: white;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.copyright {
+  color: #dddddd;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    justify-content: center;
+    gap: 12px 18px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 48px 7%;
+    row-gap: 28px;
+  }
+
+  .hero h1 {
+    font-size: clamp(32px, 8vw, 42px);
+    line-height: 1.15;
+    margin: 14px 0;
+  }
+
+  .hero-content > p:not(.eyebrow) {
+    font-size: 16px;
+  }
+
+  .hero-logo {
+    grid-row: 1;
+  }
+
+  .hero-logo img {
+    max-width: 220px;
+  }
+
+  .cards,
+  .value-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .intro,
+  .values,
+  .contact,
+  .section-dark {
+    padding: 55px 7%;
+  }
+}
