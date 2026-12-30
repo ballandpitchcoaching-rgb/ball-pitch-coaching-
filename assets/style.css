@@ -443,3 +443,348 @@ footer {
     gap: 16px;
   }
 }
+
+/* PREMIUM COACHING PRICING */
+.pricing {
+  background: #f5f7f3;
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.pricing .eyebrow {
+  color: #b18b32;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.pricing > h2 {
+  color: #123d2b;
+  font-size: clamp(28px, 5vw, 42px);
+  margin: 15px 0 35px;
+}
+
+.pricing .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.pricing .card {
+  background: linear-gradient(145deg, #123d2b, #092719);
+  color: #ffffff;
+  border: 1px solid #d4ad50;
+  border-bottom: 5px solid #d4ad50;
+  border-radius: 16px;
+  padding: 30px 22px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pricing .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(0,0,0,0.2);
+}
+
+.pricing .card h3 {
+  color: #f0c968;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.pricing .card h2 {
+  color: #ffffff;
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+.pricing .card p {
+  color: #e8eee9;
+  line-height: 1.6;
+}
+
+.pricing > .button {
+  display: inline-block;
+  margin-top: 35px;
+}
+
+@media (max-width: 600px) {
+  .pricing {
+    padding: 55px 6%;
+  }
+
+  .pricing .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =====================================
+   BALL & PITCH - PREMIUM MOBILE UPGRADE
+===================================== */
+
+/* Smooth, consistent presentation */
+html {
+  scroll-padding-top: 20px;
+}
+
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+section {
+  scroll-margin-top: 20px;
+}
+
+/* Premium navigation */
+.site-header {
+  position: relative;
+  z-index: 10;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.18);
+}
+
+.brand img {
+  border: 2px solid var(--gold);
+  padding: 3px;
+}
+
+nav a {
+  transition: color 0.2s ease;
+  padding: 7px 2px;
+}
+
+/* Premium buttons */
+.button {
+  border: 2px solid var(--gold);
+  border-radius: 30px;
+  padding: 14px 27px;
+  min-height: 48px;
+  text-align: center;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.12);
+  transition: transform 0.2s ease, background 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.button:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+/* More refined general cards */
+.card {
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.07);
+}
+
+/* Pricing cards */
+.pricing .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 310px;
+}
+
+.pricing .card .button {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--deep-green);
+  font-weight: 800;
+}
+
+.pricing .card .button:hover {
+  background: #ffffff;
+}
+
+/* Coach and programme images */
+.coach-photo img,
+.programme-card > img,
+.hero-logo img {
+  box-shadow: 0 12px 30px rgba(0,0,0,0.16);
+}
+
+/* Form improvements */
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  outline: 2px solid var(--gold);
+  border-color: var(--green);
+}
+
+/* Mobile improvements */
+@media (max-width: 700px) {
+  .site-header {
+    padding: 18px 5%;
+    gap: 15px;
+  }
+
+  .brand {
+    justify-content: center;
+  }
+
+  .brand img {
+    width: 58px;
+    height: 58px;
+  }
+
+  nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px 16px;
+  }
+
+  nav a {
+    font-size: 14px;
+    padding: 8px 3px;
+  }
+
+  .hero {
+    padding: 48px 6%;
+    gap: 24px;
+  }
+
+  .hero-logo img {
+    max-width: 200px;
+  }
+
+  .hero-content > p:not(.eyebrow) {
+    line-height: 1.75;
+  }
+
+  .intro,
+  .values,
+  .contact,
+  .section-dark,
+  .pricing,
+  .coach-profile {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .cards,
+  .value-grid {
+    gap: 18px;
+  }
+
+  .card {
+    padding: 25px 21px;
+  }
+
+  .pricing .card {
+    min-height: 0;
+    padding: 28px 22px;
+  }
+
+  .pricing .card .button {
+    align-self: stretch;
+    width: 100%;
+  }
+
+  .button {
+    min-height: 50px;
+    padding: 14px 22px;
+  }
+
+  .footer-logo {
+    width: 68px;
+    height: 68px;
+  }
+}
+
+/* Smaller phone screens */
+@media (max-width: 380px) {
+  nav {
+    gap: 8px 11px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .pricing .card h2 {
+    font-size: 30px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+
+/* Testimonials section */
+.testimonials {
+  padding: 75px 8%;
+  text-align: center;
+  background: var(--light);
+}
+
+.testimonials .cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.testimonial-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  border-bottom: 4px solid var(--gold);
+  text-align: left;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.07);
+}
+
+.testimonial-stars {
+  color: var(--gold);
+  font-size: 23px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.testimonial-card h3 {
+  color: var(--green);
+  margin-top: 18px;
+}
+
+.testimonial-card p {
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .testimonials .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Social media links */
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 18px auto;
+}
+
+.social-links a {
+  color: #d4ad50;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 9px 16px;
+  border: 1px solid #d4ad50;
+  border-radius: 25px;
+  transition: 0.3s ease;
+}
+
+.social-links a:hover {
+  background: #d4ad50;
+  color: #092719;
+}
